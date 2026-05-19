@@ -1,4 +1,4 @@
-name: ci
+name: dmg-create-image
 
 on:
   push:
